@@ -9,6 +9,7 @@ The goal of this task is to implement a Support Vector Machine (SVM) model to cl
 ##  Dataset
 
 Dataset used: Dogs vs Cats Classification Dataset
+https://www.kaggle.com/c/dogs-vs-cats/data
 
 Folder structure:
 
